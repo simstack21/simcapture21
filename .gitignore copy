@@ -1,0 +1,124 @@
+# ───────────────────────────────
+# 🧱 Core build artifacts
+# ───────────────────────────────
+node_modules/
+dist/
+build/
+.out/
+.cache/
+tmp/
+temp/
+tsconfig.tsbuildinfo
+
+# ───────────────────────────────
+# 🧩 Turborepo cache
+# ───────────────────────────────
+.turbo/
+turbo/
+turbo-run.log
+turbo.log
+
+# ───────────────────────────────
+# ⚙️ TypeScript
+# ───────────────────────────────
+*.tsbuildinfo
+*.d.ts.map
+
+# Ignore generated declaration and sourcemap outputs
+**/dist/**/*.d.ts
+**/dist/**/*.js.map
+**/dist/**/*.mjs.map
+
+# ───────────────────────────────
+# ⚡ tsup, tsc, vite
+# ───────────────────────────────
+*.log
+.vite/
+vite.config.ts.timestamp*
+.esbuild/
+.rollup.cache/
+parcel-cache/
+.storybook-out/
+storybook-static/
+
+# ───────────────────────────────
+# 🧩 Next.js / React
+# ───────────────────────────────
+.next/
+.next/
+.next/cache/
+.next/static/
+out/
+.vercel/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build output from React apps (CRA, Vite, etc.)
+build/
+coverage/
+*.local
+*.env.*
+
+# ───────────────────────────────
+# 📦 Package Managers
+# ───────────────────────────────
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+npm-debug.log*
+
+# Ignore nested lockfiles if using a single root lockfile
+apps/*/package-lock.json
+apps/*/yarn.lock
+apps/*/pnpm-lock.yaml
+packages/*/package-lock.json
+packages/*/yarn.lock
+packages/*/pnpm-lock.yaml
+
+# ───────────────────────────────
+# 🧪 Testing
+# ───────────────────────────────
+coverage/
+.jest/
+jest-cache/
+*.snap
+.vitest/
+test-results/
+playwright-report/
+
+# ───────────────────────────────
+# 🧠 IDEs, Editors, OS
+# ───────────────────────────────
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
+
+# ───────────────────────────────
+# 🧰 Misc build tools
+# ───────────────────────────────
+*.tgz
+*.bak
+*.orig
+*.rej
+
+# ───────────────────────────────
+# 📤 Local tooling or deployment
+# ───────────────────────────────
+.env
+.env.*
+*.local
+.now/
+.netlify/
+.firebase/
